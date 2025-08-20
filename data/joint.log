@@ -1,0 +1,13 @@
+[31muser 1/1:  373259460 |stage 0| main - INFO - age: 45, sex: Male
+[0m[31muser 1/1:  373259460 |stage 0| main - INFO - Starting experiment
+[0m[31muser 1/1:  373259460 |stage 0| main - INFO - ==============================
+[0m[31muser 1/1:  373259460 |stage 0| main - INFO - Began stage 'Instuctions'
+[0m[31muser 1/1:  373259460 |stage 0| main - INFO - Button or key pressed
+[0m[31muser 1/1:  373259460 |stage 0| main - INFO - Finished Instuctions via button press
+[0m[31muser 1/1:  373259460 |stage 0| main - INFO - Finished stage 'Instuctions'
+[0m[31muser 1/1:  373259460 |stage 1| main - INFO - ==============================
+[0m[31muser 1/1:  373259460 |stage 1| main - INFO - Began stage 'toy_coop'
+[0m[31muser 1/1:  373259460 |stage 1| nicewebrl.stages - INFO - Getting latest stage state
+[0m[31muser 1/1:  373259460 |stage 1| nicewebrl.stages - INFO - No stage toy_coop state found, starting new stage
+[0m[31muser 1/1:  373259460 |stage 1| nicewebrl.utils - INFO - Toggling fullscreen
+[0m
